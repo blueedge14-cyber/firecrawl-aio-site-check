@@ -1,0 +1,8 @@
+# Hikari Bakery
+
+> A small neighbourhood bakery baking sourdough and shokupan every morning.
+
+## Pages
+
+- [Home](https://bakery.example.com/): opening hours, reservations, access
+- [Menu](https://bakery.example.com/menu): breads and seasonal items
